@@ -38,7 +38,7 @@ It is deliberately independent from ART. A project may use either template alone
 
 ### Coding standards ownership
 
-Language Copier templates own their generated project-local coding conventions in the Project Skeleton Contract. ART only routes agents to the generated contract; it never owns or duplicates language policy. ICC adopts these conventions as Project Boundary guidance for generated code-like declarations, while C2C applies them to code, tests and reviews. No mandatory formatter or formatting-only CI gate is part of the default workflow, and no bulk formatting is authorized by a template update.
+Language Copier templates own their generated project-local coding conventions in the Project Skeleton Contract. ART provides fallback guidance (Google C++ Style Guide and PEP 8) for repositories without explicit project-local conventions, including documentation code examples. Explicit project-local conventions, including the generated contract when present, take precedence. ART does not duplicate language-template-specific policy. ICC adopts these conventions as Project Boundary guidance for generated code-like declarations, while C2C applies them to code, tests and reviews. No mandatory formatter or formatting-only CI gate is part of the default workflow, and no bulk formatting is authorized by a template update.
 
 ### implementation-convergence
 
