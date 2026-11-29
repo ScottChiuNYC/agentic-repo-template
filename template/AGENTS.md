@@ -65,7 +65,7 @@ https://github.com/ScottChiuNYC/agentic-repo-template/blob/main/docs/ecosystem-a
 
 ## Project coding conventions
 
-When `docs/development/PROJECT_SKELETON_CONTRACT.md` is present, it owns language-level coding standards, including Google C++ and PEP 8 where applicable and any project-specific compatibility exceptions. Read it for declarations, source, tests and examples, including when using ICC/C2C. ART does not override project-local policy. Do not run automatic formatters, add mandatory formatter-only CI, or mass-reformat unrelated code. Review modified lines and preserve intentional mathematical alignment.
+Follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) for C++ and [PEP 8](https://peps.python.org/pep-0008/) for Python by default, including declarations, source, tests, and code examples in documentation and Markdown, also when using ICC/C2C. When `docs/development/PROJECT_SKELETON_CONTRACT.md` is present, read it: it owns project-local language-level coding standards and compatibility exceptions. Explicit project-local policy takes precedence over these defaults. Do not run automatic formatters, add mandatory formatter-only CI, or mass-reformat unrelated code. Review modified lines and preserve intentional mathematical alignment.
 
 ## Post-merge publication completion gate (every merged change)
 
